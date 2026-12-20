@@ -1,0 +1,17 @@
+paper,source,variable,published
+Tamanna2025,IV,files,443
+Tamanna2025,IV,lines,23679
+Tamanna2025,V,complexity,37
+Tamanna2025,V,duplicate,19
+Tamanna2025,V,wildcard,103
+Tamanna2025,V,complexityProp,0.084
+Tamanna2025,V,duplicateProp,0.043
+Tamanna2025,V,wildcardProp,0.233
+Cardoen2026,IV-A,workflows,118363
+Cardoen2026,IV-A,repositories,34244
+Cardoen2026,V,whole,15687
+Cardoen2026,V,largest,126
+Kim2026,abstract,histories,13380
+Kim2026,abstract,pairs,6998
+Kim2026,abstract,removalRecall,80.7
+Kim2026,abstract,verified,41.3

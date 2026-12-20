@@ -3,3 +3,7 @@ cmakelint==1.4.3
 six==1.17.0
 tree-sitter==0.27.0
 tree-sitter-cmake==0.7.2.post1
+duckdb==1.4.4
+ruamel.yaml==0.18.16
+deepdiff==8.6.1
+orderly-set==5.5.0

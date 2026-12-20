@@ -1,0 +1,7 @@
+rule,scope,files,lines,events,affected,alsoSonar
+complexity,all,2428,122334,96,78,21
+complexity,roots,37,10587,20,15,9
+duplicate,all,2428,122334,22,9,6
+duplicate,roots,37,10587,9,5,4
+wildcard,all,2428,122334,972,145,30
+wildcard,roots,37,10587,97,17,11

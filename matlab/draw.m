@@ -66,6 +66,37 @@ end
 set(ax,'XLim',[.78 1000],'YLim',[.02 180],'XTick',[1 10 100 1000],'YTick',[.1 1 10 100],'YTickLabel',{'0.1','1','10','100'},'XTickLabel',{'1','10','100','1000'},'YGrid','on','XMinorTick','off','YMinorTick','off','YMinorGrid','off')
 xlabel('Files read by the parser');ylabel('Elapsed time (s)')
 finish(f,ax,out,'cost')
+orig=loadcsv('data/recent.csv');
+m=loadcsv('reference/smellSummary.csv');
+k=loadcsv('reference/clones.csv');
+v=loadcsv('reference/validation.csv');
+s=strings(0); names=["复杂度","重复查包","通配符"];
+for i=1:3
+    a=m(2*i-1,:); b=m(2*i,:);
+    s(end+1)=join([names(i) string(orig.published(i+2)) compose('%.1f',100*orig.published(i+5)) string([a.events a.affected]) compose('%.1f',100*a.affected/a.files) string(b.affected)]," & ");
+end
+rows(out,'smell',s);
+s=strings(0);
+for i=1:4
+    a=k(i,:);b=k(i+4,:);
+    s(end+1)=join(string([a.minimum a.eligible a.clones b.clones a.clones-b.clones])," & ");
+end
+rows(out,'clone',s);
+s=strings(0); names=["$d\leq 1$","$d>1$","全部"];
+for i=1:3
+    a=v(i,:);
+    assert(a.failed+a.exceptions+a.accepted+a.rejected==a.pairs)
+    s(end+1)=join([names(i) string([a.pairs a.failed a.exceptions a.accepted a.rejected])]," & ");
+end
+rows(out,'checks',s);
+t=loadcsv('reference/corpus.csv');
+s=strings(0); names=["工作流数","仓库数","整份克隆","最大类规模","演化记录","版本对"];
+observed=[k.files(2) k.repos(2) k.clones(2) k.largest(2) t.histories t.pairs];
+for i=1:6
+    s(end+1)=join([names(i) string(orig.published(8+i)) string(observed(i))]," & ");
+end
+rows(out,'datasets',s);
+
 end
 function rows(out,n,s)
 fid=fopen(fullfile(out,[n '.tex']),'w','n','UTF-8');

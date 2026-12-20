@@ -1,0 +1,4 @@
+group,pairs,failed,exceptions,accepted,rejected
+small,2874,1581,14,82,1197
+large,4124,2146,27,168,1783
+all,6998,3727,41,250,2980
