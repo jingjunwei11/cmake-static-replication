@@ -1,13 +1,22 @@
-# CMake 构建脚本的静态程序分析
+# 构建脚本与持续集成工作流的静态程序分析
 
-复现 [Han 等的 OOPSLA 2026 论文](https://doi.org/10.1145/3798218)中公开标注集上的 CMakeSonar 检出结果。另以 Tree-sitter、CMake-Lint 和 cmakelint 做行级对照。四种检查方法的目标不同，后三种没有复用 CMakeSonar 的错误定义。
+四篇 2025 至 2026 年论文的实验代码和复查材料。运行时只对公开脚本、语法树索引及工作流进行静态分析，不运行构建命令和工作流，无需 GPU、模型或 API 密钥。
+
+| 研究 | 实际运行范围 | 主要结果 |
+|---|---|---|
+| [OOPSLA 2026 · CMakeSonar](https://doi.org/10.1145/3798218) | 37 个目录入口，159 条标注 | 匹配 154 条，摘要报告 155 |
+| [ASE 2025 · Sniffer](https://doi.org/10.1109/ASE63991.2025.00246) | 作者的三项规则迁移到全部 2428 份 CMake 文件 | 通配符 972 条记录，涉及 145 份文件 |
+| [SANER 2026 · Cardoen 等](https://doi.org/10.1109/SANER67736.2026.00028) | 从公开索引重建 118363 棵工作流树，统计整份克隆 | 15687 份与论文相同，保留步骤顺序后 15679 份 |
+| [ICSME 2026 · GHA-Repair](https://github.com/sabdo4959/ICSME2026-GHA-Repair) | 用作者结构验证模块检查全部 6998 对开发者修改 | 250 对通过，2980 对拒绝，3727 对未解析，41 对异常 |
+
+以上只复现指定范围。Sniffer 没有重建历史上的 443 份脚本。工作流实验不计算局部克隆，不生成补丁，也不复现模型修复指标。
 
 ## 运行
 
 使用 macOS 或 Linux，在 Python 3.12 及以上环境中运行。测试版本为 CPython 3.14.10。
 
 ~~~sh
-git clone --branch v1.0 https://github.com/jingjunwei11/cmake-static-replication.git
+git clone --branch v2.0 https://github.com/jingjunwei11/cmake-static-replication.git
 cd cmake-static-replication
 ./run.sh
 ~~~
@@ -20,7 +29,7 @@ cd cmake-static-replication
 
 ## 复查结果
 
-作者报告检出 155 项，召回率为 97.48%。公开版本含 37 个目录入口和 159 个文件、行号、类别三元组。两轮项目分析均发出 161 条告警，匹配 154 条标注（96.86%）。5 条标注未匹配，另有 7 条告警不在标注中。多出告警不等同于确认为误报。
+CMakeSonar 作者报告检出 155 项，召回率为 97.48%。公开版本含 37 个目录入口和 159 个文件、行号、类别三元组。两轮项目分析均发出 161 条告警，匹配 154 条标注（96.86%）。5 条标注未匹配，另有 7 条告警不在标注中。多出告警不等同于确认为误报。
 
 | 内容 | 可复查材料 |
 |---|---|
@@ -30,6 +39,9 @@ cd cmake-static-replication
 | 检查器对照 | [行级结果](reference/overlap.csv)、[规则记录](reference/other.csv)、[异常文件](reference/errors.csv) |
 | 局部对照 | [独立脚本](reference/single-files.csv)、[微基准](reference/micro.csv)、[改变输入后的日志](reference/variations) |
 | 资源开销 | [新目录完整运行记录](reference/end-to-end.log)及[运行环境](reference/system.txt) |
-| 图表重建 | [MATLAB R2025b 工作流](https://github.com/jingjunwei11/cmake-static-replication/actions/runs/50621878867)和[表格核对程序](check_tables.py) |
+| 图表重建 | [MATLAB R2025b 工作流](https://github.com/jingjunwei11/cmake-static-replication/actions/runs/50638618597)和[表格核对程序](check_tables.py) |
+| 构建规则 | [全部文件](reference/smells.csv)、[统计](reference/smellSummary.csv)、[最小输入](tests/sniffer) |
+| 工作流克隆 | [长度阈值和两种顺序](reference/clones.csv)、[算法](clones.py) |
+| 结构验证 | [逐对判定](reference/workflows.csv)、[分组统计](reference/validation.csv)、[换序对照](reference/order.csv) |
 
-16 GiB 内存的 ARM64 Mac 上，CMakeSonar 两轮项目分析分别用时 107.79、99.32 秒。新目录的一键试验复用已下载的基准压缩包，耗时 118.92 秒，最大常驻内存约 248 MiB。时间随机器、文件系统及网络变化。
+16 GiB 内存的 ARM64 Mac 上，CMakeSonar 两轮项目分析分别用时 107.79、99.32 秒。新目录的一键试验复用下载好的输入，包含环境创建，全程 186.69 秒，峰值常驻内存约 394 MiB。首次下载约 1.12 GiB，计算与下载耗时随机器和网络变化。

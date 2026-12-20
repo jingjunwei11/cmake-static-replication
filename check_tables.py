@@ -20,4 +20,16 @@ p=read(Path('data/paper.csv'))[0]
 assert cells('original')[0][1:]==values(p,'projects reported accepted falsePositiveRate recall')
 a=src('counts')[0]
 assert cells('original')[1][1:]==['37',a['matched'],'--','%.2f'%(100*int(a['extra'])/int(a['alerts'])),'%.2f'%(100*int(a['matched'])/int(a['labels']))]
-print('All five MATLAB tables agree with their source columns.')
+x=read(Path('data/recent.csv'))
+ref=[r['published'] for r in x]
+for i,a in enumerate(cells('smell')):
+    b,c=src('smellSummary')[2*i:2*i+2]
+    assert a[1:]==[ref[2+i],'%.1f'%(100*float(ref[5+i])),b['events'],b['affected'],'%.1f'%(100*int(b['affected'])/int(b['files'])),c['affected']]
+k=src('clones')
+for i,a in enumerate(cells('clone')):
+    assert a==values(k[i],'minimum eligible clones')+[k[i+4]['clones'],str(int(k[i]['clones'])-int(k[i+4]['clones']))]
+assert [a[1:] for a in cells('checks')]==[values(v,'pairs failed exceptions accepted rejected') for v in src('validation')]
+obs=values(k[1],'files repos clones largest')+values(src('corpus')[0],'histories pairs')
+assert [a[1:] for a in cells('datasets')]==[[a,b] for a,b in zip(ref[8:14],obs)]
+assert list(map(lambda name:len(cells(name)),['smell','clone','checks','datasets']))==[3,4,3,6]
+print('All nine MATLAB tables agree with their source columns.')

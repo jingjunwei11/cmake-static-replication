@@ -37,6 +37,7 @@ else
     "$py" timed.py smells.py "$out"
     "$py" timed.py clones.py "$out"
     "$py" timed.py workflows.py "$out"
+    "$py" bridge.py "$out"
     "$py" studies.py "$out"
 fi
 echo "Results in $out"

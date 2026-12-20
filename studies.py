@@ -3,6 +3,8 @@ from audit import read,save,Path,sys,Counter
 import tempfile
 
 def summarize(d,out):
+    order=read(d/'order.csv')
+    assert [(a['case'],a['sorted'],a['ordered'],a['accepted']) for a in order]==[('changed','0','0','0'),('original','1','1','1'),('swapped','1','0','0')]
     r=read(d/'workflows.csv')
     corpus=read(d/'corpus.csv')[0]
     assert int(corpus['histories'])==13380 and len(r)==int(corpus['pairs'])==6998
@@ -41,5 +43,5 @@ if __name__=='__main__':
         d=Path(sys.argv[1])
         summarize(d,d)
         if d!=ref:
-            for k in ['smells','smellSummary','probe','clones','corpus','workflows','validation']:
+            for k in ['smells','smellSummary','probe','clones','corpus','workflows','validation','order']:
                 print(k,'same as reference:',read(d/(k+'.csv'))==read(ref/(k+'.csv')))
