@@ -1,0 +1,7 @@
+Total runtime 2 and time 0.02205801010131836 seconds.
+Type Error: Redundant slash in path construction : Invalid Operation
+     → cmake_projects/jrl-walkgen/tests/CMakeLists.txt:158:5
+Type Error: Redundant slash in path construction : Invalid Operation
+     → cmake_projects/jrl-walkgen/tests/CMakeLists.txt:155:5
+Type Error: Redundant slash in path construction : Invalid Operation
+     → cmake_projects/jrl-walkgen/tests/CMakeLists.txt:152:5

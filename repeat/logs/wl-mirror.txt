@@ -1,0 +1,5 @@
+Total runtime 12 and time 0.03571796417236328 seconds.
+Type Error: Redundant slash in path construction : Invalid Operation
+    → cmake_projects/wl-mirror/proto/CMakeLists.txt:47:25
+Type Error: Redundant slash in path construction : Invalid Operation
+    → cmake_projects/wl-mirror/proto/CMakeLists.txt:46:24

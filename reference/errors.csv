@@ -1,0 +1,10 @@
+tool,file,error,info
+lang,cmake_projects/ggwave/examples/arduino-tx-obsolete/CMakeLists.txt,IndexError,list index out of range
+lang,cmake_projects/libc/test/src/__support/File/testdata/CMakeLists.txt,IndexError,list index out of range
+lang,cmake_projects/libc/test/src/stdio/testdata/CMakeLists.txt,IndexError,list index out of range
+lang,cmake_projects/libc/test/src/sys/resource/testdata/CMakeLists.txt,IndexError,list index out of range
+lang,cmake_projects/libc/test/src/sys/select/testdata/CMakeLists.txt,IndexError,list index out of range
+lang,cmake_projects/misis2024s-23-18-chashin-m-y/prj.cw/opencv_/CMakeLists.txt,IndexError,list index out of range
+lang,cmake_projects/root/roottest/cling/typedef/CMakeLists.txt,UserError,
+lang,cmake_projects/root/roottest/root/aclic/with space/CMakeLists.txt,IndexError,list index out of range
+lang,cmake_projects/wxLauncher/CMakeLists.txt,InternalError,

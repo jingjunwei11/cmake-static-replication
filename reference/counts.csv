@@ -1,0 +1,4 @@
+group,labels,alerts,matched,missed,extra,single,both
+All,159,161,154,5,7,140,140
+Invalid Operation,124,122,120,4,2,110,110
+Type Mismatch,35,39,34,1,5,30,30

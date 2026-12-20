@@ -1,0 +1,27 @@
+Total runtime 42 and time 0.13550305366516113 seconds.
+Type Error: Redundant slash in path construction : Invalid Operation
+    → cmake_projects/amnezia-client/service/server/CMakeLists.txt:19:28
+Type Error: Redundant slash in path construction : Invalid Operation
+    → cmake_projects/amnezia-client/service/server/CMakeLists.txt:42:30
+Type Error: Redundant slash in path construction : Invalid Operation
+    → cmake_projects/amnezia-client/service/server/CMakeLists.txt:23:31
+Type Error: Redundant slash in path construction : Invalid Operation
+    → cmake_projects/amnezia-client/service/server/CMakeLists.txt:43:34
+Type Error: Redundant slash in path construction : Invalid Operation
+    → cmake_projects/amnezia-client/service/server/CMakeLists.txt:27:34
+Type Error: Redundant slash in path construction : Invalid Operation
+    → cmake_projects/amnezia-client/service/server/CMakeLists.txt:32:30
+Type Error: Redundant slash in path construction : Invalid Operation
+    → cmake_projects/amnezia-client/service/server/CMakeLists.txt:21:26
+Type Error: Redundant slash in path construction : Invalid Operation
+    → cmake_projects/amnezia-client/service/server/CMakeLists.txt:36:38
+Type Error: Redundant slash in path construction : Invalid Operation
+    → cmake_projects/amnezia-client/service/server/CMakeLists.txt:24:34
+Type Error: Redundant slash in path construction : Invalid Operation
+    → cmake_projects/amnezia-client/service/server/CMakeLists.txt:40:34
+Type Error: Redundant slash in path construction : Invalid Operation
+    → cmake_projects/amnezia-client/service/server/CMakeLists.txt:34:38
+Type Error: Redundant slash in path construction : Invalid Operation
+    → cmake_projects/amnezia-client/service/server/CMakeLists.txt:26:31
+Type Error: Redundant slash in path construction : Invalid Operation
+    → cmake_projects/amnezia-client/service/server/CMakeLists.txt:39:30

@@ -1,0 +1,3 @@
+Total runtime 89 and time 0.11790680885314941 seconds.
+Type Error: Path construction error in certain configuration (Union) : Invalid Operation
+     → cmake_projects/wxLauncher/CMakeLists.txt:124:25

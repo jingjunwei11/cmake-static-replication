@@ -1,0 +1,7 @@
+Total runtime 2 and time 0.016784191131591797 seconds.
+Type Error: Missing slash between path prefix and relative path : Invalid Operation
+    → cmake_projects/vision_kit/CMakeLists.txt:48:29
+Type Error: Missing slash between path prefix and relative path : Invalid Operation
+    → cmake_projects/vision_kit/CMakeLists.txt:56:27
+Type Error: Missing slash between path prefix and relative path : Invalid Operation
+    → cmake_projects/vision_kit/CMakeLists.txt:52:35

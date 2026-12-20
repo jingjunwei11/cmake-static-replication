@@ -1,0 +1,13 @@
+Total runtime 3 and time 0.0915992259979248 seconds.
+Type Error: Redundant slash in path construction : Invalid Operation
+     → cmake_projects/softwarecontainer/CMakeLists.txt:185:21
+Type Error: Required type 'Path(NSep, Sep|File)', found 'Path(Absolute, Sep)' : Type Mismatch
+    → cmake_projects/softwarecontainer/libsoftwarecontainer/CMakeLists.txt:59:78
+Type Error: Required type 'Path(NSep, Sep|File)', found 'Path(Absolute, File)' : Type Mismatch
+    → cmake_projects/softwarecontainer/libsoftwarecontainer/CMakeLists.txt:57:76
+Type Error: Required type 'Path(NSep, Sep|File)', found 'PathLike(Sep, NSep)' : Type Mismatch
+     → cmake_projects/softwarecontainer/agent/CMakeLists.txt:100:61
+Type Error: Required type 'Path(NSep, Sep|File)', found 'Path(Absolute, Sep)' : Type Mismatch
+    → cmake_projects/softwarecontainer/agent/CMakeLists.txt:89:82
+Type Error: Required type 'Path(NSep, Sep|File)', found 'PathLike(Sep, Sep)' : Type Mismatch
+    → cmake_projects/softwarecontainer/examples/temperature/temperature-service/CMakeLists.txt:27:25

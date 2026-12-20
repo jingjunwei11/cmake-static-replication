@@ -1,0 +1,11 @@
+Total runtime 10 and time 0.05037999153137207 seconds.
+Type Error: Redundant slash in path construction : Invalid Operation
+     → cmake_projects/ZenEngine/ZenCore/CMakeLists.txt:262:16
+Type Error: Redundant slash in path construction : Invalid Operation
+     → cmake_projects/ZenEngine/ZenCore/CMakeLists.txt:250:6
+Type Error: Redundant slash in path construction : Invalid Operation
+     → cmake_projects/ZenEngine/ZenCore/CMakeLists.txt:251:6
+Type Error: Redundant slash in path construction : Invalid Operation
+     → cmake_projects/ZenEngine/ZenCore/CMakeLists.txt:252:6
+Type Error: Redundant slash in path construction : Invalid Operation
+     → cmake_projects/ZenEngine/ZenCore/CMakeLists.txt:253:6

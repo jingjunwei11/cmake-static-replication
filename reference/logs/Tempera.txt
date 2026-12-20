@@ -1,0 +1,3 @@
+Total runtime 2 and time 0.02394390106201172 seconds.
+Type Error: Redundant slash in path construction : Invalid Operation
+    → cmake_projects/Tempera/CMakeLists.txt:53:9

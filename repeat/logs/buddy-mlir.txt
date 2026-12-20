@@ -1,0 +1,7 @@
+Total runtime 430 and time 0.3003268241882324 seconds.
+Type Error: Missing slash between path prefix and relative path : Invalid Operation
+   → cmake_projects/buddy-mlir/examples/BuddyStableDiffusion/CMakeLists.txt:3:10
+Type Error: Redundant slash in path construction : Invalid Operation
+     → cmake_projects/buddy-mlir/CMakeLists.txt:124:21
+Type Error: Redundant slash in path construction : Invalid Operation
+     → cmake_projects/buddy-mlir/CMakeLists.txt:123:21

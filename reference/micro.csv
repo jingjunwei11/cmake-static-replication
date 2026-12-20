@@ -1,0 +1,13 @@
+case,expected,sonar,tree,lang,style
+bare-set-0,1,1,0,0,0
+bare-set-1,0,0,0,0,0
+bare-macro-0,1,0,0,0,0
+bare-macro-1,0,0,0,0,0
+trail-set-0,0,0,0,0,0
+trail-set-1,1,1,0,0,0
+trail-macro-0,0,0,0,0,0
+trail-macro-1,1,0,0,0,0
+either-set-0,1,1,0,0,0
+either-set-1,1,1,0,0,0
+either-macro-0,1,0,0,0,0
+either-macro-1,1,0,0,0,0

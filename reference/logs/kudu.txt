@@ -1,0 +1,5 @@
+Total runtime 604 and time 0.3426821231842041 seconds.
+Type Error: Redundant slash in path construction : Invalid Operation
+     → cmake_projects/kudu/CMakeLists.txt:537:20
+Type Error: Redundant slash in path construction : Invalid Operation
+    → cmake_projects/kudu/src/kudu/codegen/CMakeLists.txt:76:15

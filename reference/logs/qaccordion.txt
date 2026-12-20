@@ -1,0 +1,13 @@
+Total runtime 18 and time 0.016043901443481445 seconds.
+Type Error: Path construction error in certain configuration (Union) : Invalid Operation
+    → cmake_projects/qaccordion/src/CMakeLists.txt:73:15
+Type Error: Path construction error in certain configuration (Union) : Invalid Operation
+    → cmake_projects/qaccordion/src/CMakeLists.txt:71:15
+Type Error: Path construction error in certain configuration (Union) : Invalid Operation
+    → cmake_projects/qaccordion/src/CMakeLists.txt:69:15
+Type Error: Path construction error in certain configuration (Union) : Invalid Operation
+    → cmake_projects/qaccordion/src/CMakeLists.txt:54:12
+Type Error: Path construction error in certain configuration (Union) : Invalid Operation
+    → cmake_projects/qaccordion/src/CMakeLists.txt:37:31
+Type Error: Path construction error in certain configuration (Union) : Invalid Operation
+    → cmake_projects/qaccordion/src/CMakeLists.txt:27:5

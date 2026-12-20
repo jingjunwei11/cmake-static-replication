@@ -1,0 +1,21 @@
+Total runtime 557 and time 4.899198055267334 seconds.
+Type Error: Redundant slash in path construction : Invalid Operation
+      → cmake_projects/MegEngine/CMakeLists.txt:1426:6
+Type Error: Redundant slash in path construction : Invalid Operation
+      → cmake_projects/MegEngine/CMakeLists.txt:1418:10
+Type Error: Required type 'Path(NSep, Sep|File)', found 'Path(Absolute, ?)' : Type Mismatch
+     → cmake_projects/MegEngine/lite/CMakeLists.txt:211:15
+Type Error: Required type 'Path(NSep, Sep|File)', found 'Path(Absolute, File)' : Type Mismatch
+     → cmake_projects/MegEngine/lite/CMakeLists.txt:205:15
+Type Error: Required type 'Path(NSep, Sep|File)', found 'Path(Absolute, File)' : Type Mismatch
+     → cmake_projects/MegEngine/lite/CMakeLists.txt:180:21
+Type Error: Redundant slash in path construction : Invalid Operation
+    → cmake_projects/MegEngine/imperative/CMakeLists.txt:80:39
+Type Error: Redundant slash in path construction : Invalid Operation
+    → cmake_projects/MegEngine/dnn/CMakeLists.txt:18:33
+Type Error: Redundant slash in path construction : Invalid Operation
+    → cmake_projects/MegEngine/dnn/CMakeLists.txt:19:6
+Type Error: Redundant slash in path construction : Invalid Operation
+   → cmake_projects/MegEngine/dnn/CMakeLists.txt:7:10
+Type Error: Redundant slash in path construction : Invalid Operation
+   → cmake_projects/MegEngine/dnn/CMakeLists.txt:8:10

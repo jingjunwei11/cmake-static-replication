@@ -1,0 +1,3 @@
+Total runtime 48 and time 0.042578935623168945 seconds.
+Type Error: Redundant slash in path construction : Invalid Operation
+    → cmake_projects/OpenCFD-AMR/CMakeLists.txt:82:24

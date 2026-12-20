@@ -1,0 +1,6 @@
+if(CHOICE)
+  set(P "${CMAKE_CURRENT_SOURCE_DIR}/data/")
+else()
+  set(P "${CMAKE_CURRENT_SOURCE_DIR}/data")
+endif()
+add_string_config(G ID "${P}file.txt" "${P}file.txt")

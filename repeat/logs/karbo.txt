@@ -1,0 +1,7 @@
+Total runtime 510 and time 1.8618040084838867 seconds.
+Type Error: Type 'List(Path)' is not concatenatable with type 'PathLike' : Type Mismatch
+    → cmake_projects/karbo/external/zstd/CMakeLists.txt:62:27
+Type Error: Path construction error in certain configuration (Union) : Invalid Operation
+     → cmake_projects/karbo/external/miniupnpc/CMakeLists.txt:133:53
+Type Error: Path construction error in certain configuration (Union) : Invalid Operation
+     → cmake_projects/karbo/external/miniupnpc/CMakeLists.txt:111:53

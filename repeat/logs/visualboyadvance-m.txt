@@ -1,0 +1,9 @@
+Total runtime 172 and time 0.7841770648956299 seconds.
+Type Error: Required type 'Path(NSep, Sep|File)', found 'Path(Absolute, File)' : Type Mismatch
+     → cmake_projects/visualboyadvance-m/src/wx/CMakeLists.txt:863:94
+Type Error: Required type 'Path(NSep, Sep|File)', found 'Path(Absolute, File)' : Type Mismatch
+     → cmake_projects/visualboyadvance-m/src/wx/CMakeLists.txt:862:95
+Type Error: Required type 'Path(NSep, Sep|File)', found 'Path(Absolute, File)' : Type Mismatch
+     → cmake_projects/visualboyadvance-m/src/wx/CMakeLists.txt:861:94
+Type Error: Type 'List(Path)' is not concatenatable with type 'PathLike' : Type Mismatch
+     → cmake_projects/visualboyadvance-m/src/wx/CMakeLists.txt:118:36

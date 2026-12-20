@@ -1,0 +1,13 @@
+Total runtime 2 and time 0.015702009201049805 seconds.
+Type Error: Redundant slash in path construction : Invalid Operation
+    → cmake_projects/Dusk/third_party/CMakeLists.txt:17:26
+Type Error: Redundant slash in path construction : Invalid Operation
+    → cmake_projects/Dusk/third_party/CMakeLists.txt:16:28
+Type Error: Redundant slash in path construction : Invalid Operation
+    → cmake_projects/Dusk/third_party/CMakeLists.txt:21:25
+Type Error: Redundant slash in path construction : Invalid Operation
+    → cmake_projects/Dusk/third_party/CMakeLists.txt:20:21
+Type Error: Redundant slash in path construction : Invalid Operation
+    → cmake_projects/Dusk/third_party/CMakeLists.txt:19:39
+Type Error: Redundant slash in path construction : Invalid Operation
+    → cmake_projects/Dusk/third_party/CMakeLists.txt:18:29

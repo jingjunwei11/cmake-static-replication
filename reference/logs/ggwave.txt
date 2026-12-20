@@ -1,0 +1,3 @@
+Total runtime 12 and time 0.09763002395629883 seconds.
+Type Error: Redundant slash in path construction : Invalid Operation
+     → cmake_projects/ggwave/CMakeLists.txt:128:36

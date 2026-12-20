@@ -1,0 +1,17 @@
+Total runtime 8 and time 0.0240020751953125 seconds.
+Type Error: Redundant slash in path construction : Invalid Operation
+    → cmake_projects/vm_manager/src/services/protos/CMakeLists.txt:27:15
+Type Error: Redundant slash in path construction : Invalid Operation
+    → cmake_projects/vm_manager/src/services/protos/CMakeLists.txt:28:15
+Type Error: Redundant slash in path construction : Invalid Operation
+    → cmake_projects/vm_manager/src/services/protos/CMakeLists.txt:29:15
+Type Error: Redundant slash in path construction : Invalid Operation
+    → cmake_projects/vm_manager/src/services/protos/CMakeLists.txt:30:15
+Type Error: Redundant slash in path construction : Invalid Operation
+    → cmake_projects/vm_manager/src/services/protos/CMakeLists.txt:24:37
+Type Error: Redundant slash in path construction : Invalid Operation
+    → cmake_projects/vm_manager/src/services/protos/CMakeLists.txt:23:37
+Type Error: Redundant slash in path construction : Invalid Operation
+    → cmake_projects/vm_manager/src/services/protos/CMakeLists.txt:22:32
+Type Error: Redundant slash in path construction : Invalid Operation
+    → cmake_projects/vm_manager/src/services/protos/CMakeLists.txt:21:32

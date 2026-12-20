@@ -1,0 +1,19 @@
+Total runtime 2 and time 0.01620006561279297 seconds.
+Type Error: Redundant slash in path construction : Invalid Operation
+     → cmake_projects/GDExtensionTemplate/CMakeLists.txt:100:21
+Type Error: Required type 'Path(NSep, Sep|File)', found 'Path(Absolute, ?)' : Type Mismatch
+     → cmake_projects/GDExtensionTemplate/CMakeLists.txt:100:21
+Type Error: Redundant slash in path construction : Invalid Operation
+     → cmake_projects/GDExtensionTemplate/CMakeLists.txt:102:21
+Type Error: Required type 'Path(NSep, Sep|File)', found 'Path(Absolute, ?)' : Type Mismatch
+     → cmake_projects/GDExtensionTemplate/CMakeLists.txt:102:21
+Type Error: Required type 'Path(NSep, Sep|File)', found 'Path(Absolute, Sep)' : Type Mismatch
+     → cmake_projects/GDExtensionTemplate/CMakeLists.txt:107:17
+Type Error: Redundant slash in path construction : Invalid Operation
+    → cmake_projects/GDExtensionTemplate/CMakeLists.txt:66:35
+Type Error: Redundant slash in path construction : Invalid Operation
+    → cmake_projects/GDExtensionTemplate/CMakeLists.txt:67:35
+Type Error: Redundant slash in path construction : Invalid Operation
+    → cmake_projects/GDExtensionTemplate/templates/CMakeLists.txt:33:11
+Type Error: Required type 'Path(NSep, Sep|File)', found 'Path(Absolute, Sep)' : Type Mismatch
+    → cmake_projects/GDExtensionTemplate/templates/CMakeLists.txt:34:17

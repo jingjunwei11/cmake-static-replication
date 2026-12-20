@@ -1,0 +1,9 @@
+Total runtime 311 and time 2.5123989582061768 seconds.
+Type Error: Required type 'Path(NSep, Sep|File)', found 'Path(Absolute, File)' : Type Mismatch
+     → cmake_projects/ogre/CMakeLists.txt:381:63
+Type Error: Redundant slash in path construction : Invalid Operation
+    → cmake_projects/ogre/Samples/Emscripten/CMakeLists.txt:33:18
+Type Error: Redundant slash in path construction : Invalid Operation
+    → cmake_projects/ogre/Samples/Emscripten/CMakeLists.txt:29:18
+Type Error: Redundant slash in path construction : Invalid Operation
+   → cmake_projects/ogre/Samples/Emscripten/CMakeLists.txt:4:29

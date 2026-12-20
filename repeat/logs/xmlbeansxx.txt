@@ -1,0 +1,27 @@
+Total runtime 85 and time 0.0724332332611084 seconds.
+Type Error: Redundant slash in path construction : Invalid Operation
+    → cmake_projects/xmlbeansxx/generator/CMakeLists.txt:26:2
+Type Error: Redundant slash in path construction : Invalid Operation
+    → cmake_projects/xmlbeansxx/generator/CMakeLists.txt:21:2
+Type Error: Redundant slash in path construction : Invalid Operation
+    → cmake_projects/xmlbeansxx/generator/CMakeLists.txt:22:2
+Type Error: Redundant slash in path construction : Invalid Operation
+    → cmake_projects/xmlbeansxx/generator/CMakeLists.txt:23:2
+Type Error: Redundant slash in path construction : Invalid Operation
+    → cmake_projects/xmlbeansxx/generator/CMakeLists.txt:10:2
+Type Error: Redundant slash in path construction : Invalid Operation
+    → cmake_projects/xmlbeansxx/generator/CMakeLists.txt:11:2
+Type Error: Redundant slash in path construction : Invalid Operation
+    → cmake_projects/xmlbeansxx/generator/CMakeLists.txt:12:2
+Type Error: Redundant slash in path construction : Invalid Operation
+    → cmake_projects/xmlbeansxx/generator/CMakeLists.txt:13:2
+Type Error: Redundant slash in path construction : Invalid Operation
+    → cmake_projects/xmlbeansxx/generator/CMakeLists.txt:14:2
+Type Error: Redundant slash in path construction : Invalid Operation
+    → cmake_projects/xmlbeansxx/generator/CMakeLists.txt:15:2
+Type Error: Redundant slash in path construction : Invalid Operation
+    → cmake_projects/xmlbeansxx/generator/CMakeLists.txt:16:2
+Type Error: Redundant slash in path construction : Invalid Operation
+    → cmake_projects/xmlbeansxx/generator/CMakeLists.txt:17:2
+Type Error: Redundant slash in path construction : Invalid Operation
+    → cmake_projects/xmlbeansxx/generator/CMakeLists.txt:18:2

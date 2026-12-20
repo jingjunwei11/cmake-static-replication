@@ -1,0 +1,9 @@
+Total runtime 69 and time 0.11511421203613281 seconds.
+Type Error: Path construction error in certain configuration (Union) : Invalid Operation
+    → cmake_projects/bitshares1-qtwallet/CMakeLists.txt:64:36
+Type Error: Path construction error in certain configuration (Union) : Invalid Operation
+    → cmake_projects/bitshares1-qtwallet/CMakeLists.txt:67:42
+Type Error: Path construction error in certain configuration (Union) : Invalid Operation
+    → cmake_projects/bitshares1-qtwallet/CMakeLists.txt:66:51
+Type Error: Path construction error in certain configuration (Union) : Invalid Operation
+    → cmake_projects/bitshares1-qtwallet/CMakeLists.txt:65:44

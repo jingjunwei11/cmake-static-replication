@@ -1,0 +1,11 @@
+Total runtime 126 and time 1.3438451290130615 seconds.
+Type Error: Redundant slash in path construction : Invalid Operation
+     → cmake_projects/tvm/src/CMakeLists.txt:334:16
+Type Error: Redundant slash in path construction : Invalid Operation
+     → cmake_projects/tvm/src/CMakeLists.txt:254:26
+Type Error: Redundant slash in path construction : Invalid Operation
+     → cmake_projects/tvm/src/CMakeLists.txt:253:17
+Type Error: Required type 'Path(NSep, Sep|File)', found 'Path(Absolute, File)' : Type Mismatch
+   → cmake_projects/tvm/3rd-party/mpark/CMakeLists.txt:6:53
+Type Error: Missing slash between path prefix and relative path : Invalid Operation
+   → cmake_projects/tvm/3rd-party/mpark/CMakeLists.txt:2:43

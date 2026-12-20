@@ -1,0 +1,5 @@
+Total runtime 2 and time 0.022075891494750977 seconds.
+Type Error: Type 'List(Path)' is not concatenatable with type 'PathLike' : Type Mismatch
+    → cmake_projects/blending/src/blending/CMakeLists.txt:28:5
+Type Error: Type 'List(Path)' is not concatenatable with type 'PathLike' : Type Mismatch
+    → cmake_projects/blending/src/utils/CMakeLists.txt:27:5

@@ -1,0 +1,9 @@
+Total runtime 30 and time 0.06563687324523926 seconds.
+Type Error: Path construction error in certain configuration (Union) : Invalid Operation
+    → cmake_projects/Socket/network/CMakeLists.txt:69:29
+Type Error: Path construction error in certain configuration (Union) : Invalid Operation
+    → cmake_projects/Socket/network/CMakeLists.txt:68:32
+Type Error: Path construction error in certain configuration (Union) : Invalid Operation
+    → cmake_projects/Socket/network/CMakeLists.txt:67:29
+Type Error: Path construction error in certain configuration (Union) : Invalid Operation
+    → cmake_projects/Socket/network/CMakeLists.txt:65:55

@@ -1,0 +1,9 @@
+Total runtime 24 and time 0.011758089065551758 seconds.
+Type Error: Path construction error in certain configuration (Union) : Invalid Operation
+    → cmake_projects/openssl-cmake/CMakeLists.txt:96:27
+Type Error: Path construction error in certain configuration (Union) : Invalid Operation
+    → cmake_projects/openssl-cmake/CMakeLists.txt:94:23
+Type Error: Path construction error in certain configuration (Union) : Invalid Operation
+    → cmake_projects/openssl-cmake/CMakeLists.txt:93:23
+Type Error: Path construction error in certain configuration (Union) : Invalid Operation
+    → cmake_projects/openssl-cmake/CMakeLists.txt:92:23

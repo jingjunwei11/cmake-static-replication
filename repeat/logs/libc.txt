@@ -1,0 +1,7 @@
+Total runtime 1575 and time 0.8708250522613525 seconds.
+Type Error: Redundant Slash in path construction'//headers.txt' : Invalid Operation
+     → cmake_projects/libc/CMakeLists.txt:190:55
+Type Error: Required type 'Path(NSep, Sep|File)', found 'Path(Absolute, ?)' : Type Mismatch
+     → cmake_projects/libc/include/CMakeLists.txt:561:25
+Type Error: Expr tend to be a not derefed variable : Type Mismatch
+    → cmake_projects/libc/test/UnitTest/CMakeLists.txt:37:26

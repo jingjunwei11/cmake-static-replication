@@ -1,0 +1,19 @@
+Total runtime 72 and time 0.6920740604400635 seconds.
+Type Error: Required type 'Path(NSep, Sep|File)', found 'PathLike(Sep, NSep)' : Type Mismatch
+     → cmake_projects/NFDecoder/libraries/CMakeLists.txt:533:19
+Type Error: Redundant slash in path construction : Invalid Operation
+     → cmake_projects/NFDecoder/libraries/CMakeLists.txt:499:24
+Type Error: Redundant slash in path construction : Invalid Operation
+     → cmake_projects/NFDecoder/libraries/CMakeLists.txt:498:27
+Type Error: Redundant slash in path construction : Invalid Operation
+     → cmake_projects/NFDecoder/libraries/CMakeLists.txt:497:23
+Type Error: Redundant slash in path construction : Invalid Operation
+     → cmake_projects/NFDecoder/libraries/CMakeLists.txt:496:27
+Type Error: Redundant slash in path construction : Invalid Operation
+     → cmake_projects/NFDecoder/libraries/CMakeLists.txt:495:25
+Type Error: Redundant slash in path construction : Invalid Operation
+     → cmake_projects/NFDecoder/libraries/CMakeLists.txt:494:25
+Type Error: Redundant slash in path construction : Invalid Operation
+     → cmake_projects/NFDecoder/libraries/CMakeLists.txt:493:25
+Type Error: Redundant slash in path construction : Invalid Operation
+     → cmake_projects/NFDecoder/libraries/CMakeLists.txt:492:24

@@ -1,0 +1,7 @@
+Total runtime 18 and time 0.12403035163879395 seconds.
+Type Error: Redundant slash in path construction : Invalid Operation
+     → cmake_projects/CppKAI/Test/Language/CMakeLists.txt:193:31
+Type Error: Missing slash between path prefix and relative path : Invalid Operation
+    → cmake_projects/CppKAI/Test/Language/CMakeLists.txt:19:21
+Type Error: Missing slash between path prefix and relative path : Invalid Operation
+    → cmake_projects/CppKAI/Test/Language/CMakeLists.txt:16:14

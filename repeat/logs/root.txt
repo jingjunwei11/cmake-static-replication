@@ -1,0 +1,25 @@
+Total runtime 1151 and time 76.0774929523468 seconds.
+Type Error: Redundant slash in path construction : Invalid Operation
+     → cmake_projects/root/interpreter/CMakeLists.txt:343:26
+Type Error: Redundant slash in path construction : Invalid Operation
+     → cmake_projects/root/interpreter/CMakeLists.txt:342:26
+Type Error: Redundant slash in path construction : Invalid Operation
+     → cmake_projects/root/interpreter/CMakeLists.txt:341:26
+Type Error: Redundant slash in path construction : Invalid Operation
+     → cmake_projects/root/interpreter/CMakeLists.txt:337:15
+Type Error: Type 'PathLike' is not concatenatable with type 'Ref(PathLike)' : Type Mismatch
+     → cmake_projects/root/interpreter/llvm-project/clang/CMakeLists.txt:774:9
+Type Error: Type 'Path' is not concatenatable with type 'List(Path)' : Type Mismatch
+     → cmake_projects/root/interpreter/cling/CMakeLists.txt:458:27
+Type Error: Type 'PathLike' is not concatenatable with type 'Ref(PathLike)' : Type Mismatch
+     → cmake_projects/root/interpreter/cling/tools/libcling/CMakeLists.txt:102:10
+Type Error: Path construction error in certain configuration (Union) : Invalid Operation
+    → cmake_projects/root/misc/gdbPrinters/CMakeLists.txt:19:29
+Type Error: Redundant slash in path construction : Invalid Operation
+    → cmake_projects/root/bindings/jupyroot/CMakeLists.txt:32:68
+Type Error: Type 'List(Path)' is not concatenatable with type 'PathLike' : Type Mismatch
+    → cmake_projects/root/gui/cefdisplay/CMakeLists.txt:25:20
+Type Error: Required type 'Path(NSep, Sep|File)', found 'Path(Absolute, File)' : Type Mismatch
+   → cmake_projects/root/interpreter/llvm-project/clang/utils/hmaptool/CMakeLists.txt:1:40
+Type Error: Type 'PathLike' is not concatenatable with type 'Ref(PathLike)' : Type Mismatch
+    → cmake_projects/root/interpreter/cling/tools/Jupyter/CMakeLists.txt:89:22

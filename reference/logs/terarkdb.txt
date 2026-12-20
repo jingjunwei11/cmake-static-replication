@@ -1,0 +1,3 @@
+Total runtime 249 and time 0.7592027187347412 seconds.
+Type Error: Required type 'Path(Sep|NSep, Sep|File)', found 'List(Path(Absolute, File))' : Type Mismatch
+     → cmake_projects/terarkdb/CMakeLists.txt:103:13

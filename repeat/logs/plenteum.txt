@@ -1,0 +1,7 @@
+Total runtime 559 and time 2.461221694946289 seconds.
+Type Error: Type 'List(Path)' is not concatenatable with type 'PathLike' : Type Mismatch
+    → cmake_projects/plenteum/external/zstd/CMakeLists.txt:62:27
+Type Error: Path construction error in certain configuration (Union) : Invalid Operation
+     → cmake_projects/plenteum/external/miniupnpc/CMakeLists.txt:133:53
+Type Error: Path construction error in certain configuration (Union) : Invalid Operation
+     → cmake_projects/plenteum/external/miniupnpc/CMakeLists.txt:111:53

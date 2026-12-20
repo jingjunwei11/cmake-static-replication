@@ -1,0 +1,3 @@
+Total runtime 2 and time 0.02180314064025879 seconds.
+Type Error: Missing slash between path prefix and relative path : Invalid Operation
+    → cmake_projects/misis2024s-23-18-chashin-m-y/CMakeLists.txt:12:51

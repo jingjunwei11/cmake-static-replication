@@ -1,0 +1,9 @@
+Total runtime 13 and time 0.013732194900512695 seconds.
+Type Error: Redundant slash in path construction : Invalid Operation
+    → cmake_projects/obs-chapter-marker-manager/CMakeLists.txt:91:17
+Type Error: Required type 'Path(NSep, Sep|File)', found 'Path(Absolute, ?)' : Type Mismatch
+    → cmake_projects/obs-chapter-marker-manager/CMakeLists.txt:91:17
+Type Error: Redundant slash in path construction : Invalid Operation
+    → cmake_projects/obs-chapter-marker-manager/CMakeLists.txt:89:25
+Type Error: Required type 'Path(NSep, Sep|File)', found 'Path(Absolute, File)' : Type Mismatch
+    → cmake_projects/obs-chapter-marker-manager/CMakeLists.txt:89:25
