@@ -32,7 +32,7 @@ s=strings(0);
 for i=1:2:height(w)
     a=w(i:i+1,:);
     u=["无","有","分支"]; k=["赋值","自定义命令"];
-    s(end+1)=join([u(ceil(i/4)) k(1+mod((i-1)/2,2)) string([a.expected' a.sonar'])]," & ");
+    s(end+1)=join([u(ceil(i/4)) k(1+mod((i-1)/2,2)) string([a.expected(1) a.sonar(1) a.expected(2) a.sonar(2)])]," & ");
 end
 rows(out,'micro',s);
 a=x(1,:);
