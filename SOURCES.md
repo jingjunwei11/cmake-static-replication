@@ -1,0 +1,8 @@
+# 论文、输入和软件来源
+
+- Han, Zhong, Li, Xue and Yuan. [CMakeSonar: A Static Approach to Detecting CMake Bugs with a Fine-Grained Type System](https://doi.org/10.1145/3798218). PACMPL 10, OOPSLA1, 2026. [主会研究论文页面](https://2026.splashcon.org/details/oopsla-2026/19/CMakeSonar-A-Static-Approach-to-Detecting-CMake-Bugs-with-a-Fine-Grained-Type-System)列有 36 项目、155 个发现、23 个已被接受并修复、4.32% 和 97.48%。data/paper.csv 只记录这五个摘要数值。另见 [ACM 实验材料条目](https://doi.org/10.1145/3747415)。
+- 使用 [CMakeSonar-code v1.0](https://github.com/CMakeSonar/CMakeSonar-code/tree/9cfa9385e87e327d39b3d2dd0c4455cf91a17555)，原始实现由 CMakeSonar Authors 发布，许可为 Apache 2.0。脚本按固定提交获取 20 份 Python 源码，不改动求解器。
+- 原始标注 [benchmark.json](https://github.com/CMakeSonar/CMakeSonar-Benchmark/blob/1a75e9ee9c1c6f46f206fc5d8f0043e44bc6ef35/benchmark.json) 由作者维护。项目从 [CMakeSonar-Benchmark 固定归档](https://codeload.github.com/CMakeSonar/CMakeSonar-Benchmark/tar.gz/1a75e9ee9c1c6f46f206fc5d8f0043e44bc6ef35) 取得，第三方项目保留原许可。作者的[历史反馈](https://github.com/CMakeSonar/CMakeSonar-report)不参与命中判定。
+- CppKAI 版本实验使用 [d3b1a3b](https://github.com/cschladetsch/CppKAI/tree/d3b1a3b2a0ad99a6810314b3e93ef33929c60a9b) 和 [d3fb97d](https://github.com/cschladetsch/CppKAI/tree/d3fb97da74fd01e510894f6da88def8a54227dd9)。两版的根脚本均与基准匹配。未假定某一版即论文实际使用的提交。
+- [Tree-sitter](https://pypi.org/project/tree-sitter/0.27.0/) 与 [CMake 语法](https://pypi.org/project/tree-sitter-cmake/0.7.2.post1/)、[cmakelang 的 CMake-Lint](https://cmake-format.readthedocs.io/en/latest/cmake-lint.html) 和 [cmakelint](https://pypi.org/project/cmakelint/1.4.3/) 均为独立的软件对照。没有为它们假定同一基准上的论文数据。
+- 本仓库另行编写运行与核对程序、12 个微基准和 MATLAB 脚本。reference、repeat 为本次实测结果。全部随 Git 版本归档，无需使用短期 Actions 附件链接。

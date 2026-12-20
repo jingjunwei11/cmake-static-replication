@@ -66,12 +66,19 @@ def analyze(d,out):
         row=dict(tool=k,files=len(common),marked=len(targets),flagged=len(flagged),overlap=len(flagged&targets),elsewhere=len(flagged-targets))
         summaries.append(row);print(row)
     save(out/'overlap.csv',summaries,'tool files marked flagged overlap elsewhere')
-    for k in ('d3b1a3','d3fb97','assign','prefix'):
+    for k in ('d3b1a3','d3fb97','assign','prefix','vm'):
         log,=(d/'variations'/k/'logs').glob('*.txt')
         v=set(sonar(log.read_text()))
         b={t for t in pred if t[0].split('/')[1]!=log.stem}|v
         print(k,len(b),len(b&gold),len(b-gold))
     assert len(read(d/'micro.csv'))==12
+    if d.resolve()==(HERE/'reference').resolve():
+        assert len(read(d/'errors.csv'))==9
+        assert sum(r['expected']=='1' for r in read(d/'micro.csv'))==8
+        assert sum(r['sonar']=='1' for r in read(d/'micro.csv'))==4
+        assert not sonar((d/'variations/vm/logs/vm_manager.txt').read_text())
+        assert all(r['tool']!='tree' for r in read(d/'variations/prefix/others.csv'))
+        assert len(pred)==161 and len(pred&gold)==154
     return pred
 if __name__=='__main__':
     if len(sys.argv)==1:
